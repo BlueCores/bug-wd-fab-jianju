@@ -1,1 +1,17 @@
+<template>
+	<view>
+		<wd-fab type="primary" draggable>
+			<wd-button icon="heart-fill" type="primary" round />
+			<wd-button icon="star" type="success" round />
+		</wd-fab>
 
+	</view>
+</template>
+
+<script setup lang="ts">
+
+</script>
+
+<style>
+
+</style>
